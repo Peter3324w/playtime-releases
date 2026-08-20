@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "updated": "2026-08-20",
+  "junkExe": ["oalinst"],
+  "entrypoint": {
+    "asn_app_pcdx9_final.exe": "Launcher.exe"
+  },
+  "appidByExe": {
+    "asn_app_pcdx9_final.exe": 212480
+  },
+  "notOnSteam": []
+}
