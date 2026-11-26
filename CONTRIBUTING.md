@@ -2,6 +2,10 @@
 
 ## Before you open a PR
 
+**Your change is public domain.** `gamedata.json` is released under CC0 (see
+[LICENSE](LICENSE)); opening a pull request means you agree to release your
+entry the same way.
+
 **Say how you know.** "Launcher.exe is the one that works, the other opens and
 closes instantly" is a good reason. "I think it's this one" is not — a wrong
 entry sends every PlayTime user's game to the wrong executable.

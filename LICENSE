@@ -1,0 +1,19 @@
+Copyright (c) 2026 Peter Phiri. All rights reserved.
+
+PlayTime, including its installers, code, artwork, logo, screenshots and the
+text of this repository, is proprietary. You may download the installers from
+this repository and use PlayTime under the licence shown when you install it
+and the terms at https://peters-cave.vercel.app/legal.
+
+You may not copy, modify, rename, repackage, redistribute, sell or publish
+PlayTime or any part of it without written permission from Peter Phiri.
+
+----------------------------------------------------------------------------
+
+Exception: gamedata.json
+
+gamedata.json is community-maintained game data. To the extent possible under
+law, its contents are dedicated to the public domain under CC0 1.0
+(https://creativecommons.org/publicdomain/zero/1.0/). By opening a pull
+request that changes gamedata.json, you agree to release your contribution
+under the same terms.

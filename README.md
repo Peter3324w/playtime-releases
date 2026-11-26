@@ -262,3 +262,10 @@ the rules for pull requests are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Bugs, ideas and questions go through the
 [feedback page](https://peters-cave.vercel.app/feedback?app=playtime).
+
+## Licence
+
+PlayTime is proprietary: copyright (c) 2026 Peter Phiri, all rights reserved.
+Download and use it freely; copying, renaming or redistributing it is not
+allowed. `gamedata.json` is the exception and is public domain (CC0). Details
+are in [LICENSE](LICENSE).
